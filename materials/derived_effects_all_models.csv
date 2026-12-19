@@ -1,0 +1,36 @@
+model,effect,IRR,CI_lower,CI_upper
+"N1 notices/all, step Dec-2022, pub denom",Immediate level change (post),2.2410153356254003,1.2963705520908813,3.874007880237742
+"N1 notices/all, step Dec-2022, pub denom",Monthly trend BEFORE intervention (time),1.0131783479215355,1.0082826709551929,1.0180977956553912
+"N1 notices/all, step Dec-2022, pub denom",Monthly trend AFTER intervention (time+time_after),0.9691955361897138,0.9520117298954208,0.9866895100896014
+"N2 notices/excl-Hindawi, step Dec-2022, pub denom",Immediate level change (post),0.7658839607588931,0.5619912664697246,1.0437497454941846
+"N2 notices/excl-Hindawi, step Dec-2022, pub denom",Monthly trend BEFORE intervention (time),1.0131285069218614,1.0081178688409438,1.0181640493267219
+"N2 notices/excl-Hindawi, step Dec-2022, pub denom",Monthly trend AFTER intervention (time+time_after),1.000860403065938,0.9878620605604528,1.0140297784662327
+"N3 notices/all, step lagged +6mo (2023-06)",Immediate level change (post),2.8493922271304952,1.7237768259077275,4.710027389860206
+"N3 notices/all, step lagged +6mo (2023-06)",Monthly trend BEFORE intervention (time),1.009339907101928,1.0033356939702174,1.0153800509550786
+"N3 notices/all, step lagged +6mo (2023-06)",Monthly trend AFTER intervention (time+time_after),0.9549816721241976,0.9431629999104217,0.9669484428245658
+"N3 notices/all, step lagged +12mo (2023-12)",Immediate level change (post),0.896982706964662,0.5113865508412476,1.5733264304078698
+"N3 notices/all, step lagged +12mo (2023-12)",Monthly trend BEFORE intervention (time),1.0234762129881378,1.012817815238485,1.034246774486177
+"N3 notices/all, step lagged +12mo (2023-12)",Monthly trend AFTER intervention (time+time_after),0.9655059816577861,0.9503805322968213,0.9808721548242125
+"N3 notices/all, step lagged +18mo (2024-06)",Immediate level change (post),0.4973358668805001,0.312039841127072,0.7926646917662447
+"N3 notices/all, step lagged +18mo (2024-06)",Monthly trend BEFORE intervention (time),1.0228622095221716,1.0149969662489056,1.0307884008118402
+"N3 notices/all, step lagged +18mo (2024-06)",Monthly trend AFTER intervention (time+time_after),0.9818348851626918,0.9656740681461767,0.9982661578280188
+"N4 simple before/after, all notices",Immediate level change (post),1.6309390371953063,1.037355515209366,2.5641760264904954
+"N4 simple before/after, excl. Hindawi",Immediate level change (post),1.0576461375718527,0.8622376074183911,1.2973400170631424
+"N5 NEGATIVE CONTROL EoC+corrections, step Dec-2022, pub denom",Immediate level change (post),0.3662225373910403,0.1868092452068532,0.7179459814455248
+"N5 NEGATIVE CONTROL EoC+corrections, step Dec-2022, pub denom",Monthly trend BEFORE intervention (time),1.022854405761024,1.0017934993621125,1.0443580798347372
+"N5 NEGATIVE CONTROL EoC+corrections, step Dec-2022, pub denom",Monthly trend AFTER intervention (time+time_after),0.9588125226338412,0.9458335598840156,0.9719695859303231
+"N6 notices/all, step Dec-2022, CREATED denom",Immediate level change (post),2.0394436542598844,1.2430640629768146,3.3460306212540636
+"N6 notices/all, step Dec-2022, CREATED denom",Monthly trend BEFORE intervention (time),1.0151407132996066,1.009889607768952,1.0204191229128878
+"N6 notices/all, step Dec-2022, CREATED denom",Monthly trend AFTER intervention (time+time_after),0.9713881414090126,0.9562991718320768,0.9867151923412398
+"N6 notices/excl-Hindawi, step Dec-2022, CREATED denom",Immediate level change (post),0.7609393622669426,0.5528410750418287,1.0473691973835544
+"N6 notices/excl-Hindawi, step Dec-2022, CREATED denom",Monthly trend BEFORE intervention (time),1.0150310192905798,1.0098066174256315,1.0202824504642845
+"N6 notices/excl-Hindawi, step Dec-2022, CREATED denom",Monthly trend AFTER intervention (time+time_after),1.0003390443420204,0.9884497767029633,1.0123713184224006
+"C1 cohort within-24m, all papers, post=pub>=Dec-2022",Immediate level change (post),0.15639718990068943,0.08690253323405872,0.28146568458427806
+"C1 cohort within-24m, all papers, post=pub>=Dec-2022",Monthly trend BEFORE intervention (time),1.0505566122333905,1.0416386032429525,1.0595509729297903
+"C1 cohort within-24m, all papers, post=pub>=Dec-2022",Monthly trend AFTER intervention (time+time_after),1.0282272726167285,0.9789825356110412,1.0799491162454116
+"C2 cohort within-24m, excl. Hindawi papers, post=pub>=Dec-2022",Immediate level change (post),0.6437566864657286,0.3469846211112771,1.1943545798717978
+"C2 cohort within-24m, excl. Hindawi papers, post=pub>=Dec-2022",Monthly trend BEFORE intervention (time),1.001793850693324,0.9792185906717544,1.0248895689352504
+"C2 cohort within-24m, excl. Hindawi papers, post=pub>=Dec-2022",Monthly trend AFTER intervention (time+time_after),1.0447335081823352,0.9887177566347161,1.1039228291337493
+"C3 cohort within-12m, all papers, post=pub>=Dec-2022",Immediate level change (post),0.3527582195185529,0.15071155659491625,0.8256723256622318
+"C3 cohort within-12m, all papers, post=pub>=Dec-2022",Monthly trend BEFORE intervention (time),1.0317537516885849,1.0213039810843203,1.0423104421792926
+"C3 cohort within-12m, all papers, post=pub>=Dec-2022",Monthly trend AFTER intervention (time+time_after),0.9831266421242195,0.9437265897317619,1.0241716244629337

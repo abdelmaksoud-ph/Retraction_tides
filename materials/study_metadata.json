@@ -1,0 +1,52 @@
+{
+    "question": "Did retraction rates change after the public release of ChatGPT (2022-11-30)? Temporal association only; not causal.",
+    "study_start_year": 2019,
+    "study_end_year": 2026,
+    "chatgpt_public_release": "2022-11-30",
+    "first_post_notice_month": "2022-12",
+    "first_post_publication_month": "2022-12",
+    "extraction_date": "2026-12-19",
+    "last_month_analysed": "2026-08",
+    "retraction_source": "Retraction Watch Database via Crossref GitLab",
+    "retraction_file_sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee",
+    "crossref_cache_sha256": {
+        "crossref_annual_journal_articles.csv": "039425e6b41fd053de98521fcc0c6c55b2f263b91e3dc22ace0a95a7aa44857b",
+        "crossref_monthly_created_all.csv": "5804ac7cc99e6e2473e5294c1f7805c1fbe48533a9add3c6021befb6c953a022",
+        "crossref_monthly_pub_all.csv": "ca76ef5027d6e07085b3841f73eb8dcc2c6250c71dae01fae4bdafe12ced5385"
+    },
+    "primary_denominator": "Crossref REST API; basis=pub; work_type=all",
+    "created_date_sensitivity_run": true,
+    "journal_annual_sensitivity_run": true,
+    "months_excluded_for_recording_delay": 3,
+    "hindawi_text_match": "hindawi",
+    "newey_west_maxlags": 12,
+    "lag_grid_months": [
+        0,
+        6,
+        12,
+        18
+    ],
+    "models_fitted": [
+        "C1",
+        "C2",
+        "C3",
+        "N1",
+        "N2",
+        "N3_lag12",
+        "N3_lag18",
+        "N3_lag6",
+        "N4_all",
+        "N4_excl",
+        "N5",
+        "N6_N1",
+        "N6_N2"
+    ],
+    "python": "3.12.3",
+    "pandas": "2.2.3",
+    "numpy": "2.1.0",
+    "statsmodels": "0.15.0",
+    "scipy": "1.15.2",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "note": "Crossref primary totals are ALL registered work types, not only journal articles. Notice-date analyses measure editorial activity, lagged years behind publication. Cohort analyses use DOI-linked Retraction Watch records and are not a complete survival analysis. Nothing here identifies AI-generated content."
+}
